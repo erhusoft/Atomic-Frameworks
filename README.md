@@ -53,6 +53,10 @@ Todos los módulos y aplicaciones resuelven sus dependencias por rutas relativas
 
 ```text
 Atomic-Workspace/
+├── Atomic-Frameworks/
+│   └── examples/
+│       ├── Gallery/
+│       └── GraphViewStudioUI/
 ├── AtomicGraph/
 ├── AtomicGraphics/
 ├── AtomicText/
@@ -61,9 +65,7 @@ Atomic-Workspace/
 ├── AtomicCore/
 ├── AtomicUI/
 ├── AtomicData/
-├── AtomicChart/
-├── Examples/Gallery/
-└── GraphViewStudioUI/
+└── AtomicChart/
 ```
 
 ---
@@ -93,12 +95,12 @@ Esto genera `AtomicGraph/build-release/libatg.a`, que enlaza el adaptador Swift.
 
 ```sh
 # Gallery
-cd Examples/Gallery
+cd Atomic-Frameworks/examples/Gallery
 ATOMIC_UI=1 swift build -c release
 .build/release/Gallery
 
 # GraphViewStudioUI
-cd GraphViewStudioUI
+cd Atomic-Frameworks/examples/GraphViewStudioUI
 ATOMIC_UI=1 swift build -c release
 .build/release/GraphViewStudioUI
 ```
@@ -106,7 +108,7 @@ ATOMIC_UI=1 swift build -c release
 **Con SwiftUI nativo del sistema (solo macOS, para comparación):**
 
 ```sh
-cd GraphViewStudioUI
+cd Atomic-Frameworks/examples/GraphViewStudioUI
 swift build -c release
 .build/release/GraphViewStudioUI
 ```
@@ -147,11 +149,11 @@ En **CMD**:
 set ATOMIC_UI=1
 
 REM Gallery
-cd Examples\Gallery
+cd Atomic-Frameworks\examples\Gallery
 swift build -c release --build-system native
 
 REM GraphViewStudioUI
-cd GraphViewStudioUI
+cd Atomic-Frameworks\examples\GraphViewStudioUI
 swift build -c release --build-system native
 ```
 

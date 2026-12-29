@@ -1,0 +1,45 @@
+// Copyright 2026 erhusoft
+// SPDX-License-Identifier: Apache-2.0
+
+/// Names of SF Symbols to browse. The system has thousands and no public list of them; these are common ones.
+enum SymbolCatalog {
+    static let names = [
+        "house", "gearshape", "trash", "folder", "doc",
+        "doc.text", "doc.on.doc", "doc.richtext", "tray", "tray.full",
+        "paperplane", "envelope", "envelope.open", "calendar", "clock",
+        "alarm", "timer", "stopwatch", "star", "heart",
+        "flag", "bell", "bookmark", "tag", "bolt",
+        "flame", "drop", "leaf", "sun.max", "moon",
+        "cloud", "cloud.rain", "snowflake", "wind", "thermometer.medium",
+        "umbrella", "person", "person.2", "person.3", "person.crop.circle",
+        "figure.walk", "hand.raised", "hand.thumbsup", "hand.thumbsdown", "hand.tap",
+        "eye", "eye.slash", "ear", "mouth", "brain",
+        "plus", "minus", "multiply", "divide", "equal",
+        "checkmark", "xmark", "checkmark.circle", "xmark.circle", "plus.circle",
+        "minus.circle", "questionmark.circle", "info.circle", "exclamationmark.triangle", "chevron.left",
+        "chevron.right", "chevron.up", "chevron.down", "arrow.left", "arrow.right",
+        "arrow.up", "arrow.down", "arrow.clockwise", "arrow.counterclockwise", "arrow.up.arrow.down",
+        "arrow.uturn.left", "arrow.uturn.right", "square.and.arrow.up", "square.and.arrow.down", "square.and.pencil",
+        "pencil", "scribble", "paintbrush", "paintpalette", "eyedropper",
+        "scissors", "wand.and.stars", "slider.horizontal.3", "magnifyingglass", "link",
+        "paperclip", "lock", "lock.open", "key", "pin",
+        "mappin.and.ellipse", "map", "location", "globe", "network",
+        "wifi", "antenna.radiowaves.left.and.right", "play", "pause", "stop",
+        "backward", "forward", "shuffle", "repeat", "speaker",
+        "speaker.wave.3", "speaker.slash", "music.note", "mic", "video",
+        "camera", "photo", "film", "tv", "desktopcomputer",
+        "laptopcomputer", "display", "keyboard", "computermouse", "printer",
+        "headphones", "iphone", "ipad", "applewatch", "gamecontroller",
+        "cpu", "memorychip", "internaldrive", "externaldrive", "cart",
+        "bag", "creditcard", "dollarsign.circle", "gift", "chart.bar",
+        "chart.pie", "chart.line.uptrend.xyaxis", "percent", "number", "textformat",
+        "bold", "italic", "underline", "list.bullet", "list.number",
+        "square", "circle", "triangle", "diamond", "hexagon",
+        "square.grid.2x2", "square.stack", "rectangle.split.3x1", "sidebar.left", "sidebar.right",
+        "macwindow", "menubar.rectangle", "tablecells", "circle.lefthalf.filled", "car",
+        "bus", "tram", "airplane", "bicycle", "fuelpump",
+        "building.2", "hammer", "wrench.and.screwdriver", "screwdriver", "stethoscope",
+        "cross", "pills", "bandage", "book", "books.vertical",
+        "graduationcap", "lightbulb", "power", "accessibility", "ellipsis",
+    ]
+}
