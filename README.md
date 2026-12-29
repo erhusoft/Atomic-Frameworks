@@ -11,14 +11,14 @@ Repository index for the **Atomic SDK** — a native, SwiftUI-compatible declara
 | Module | Layer | Description | Status |
 | :--- | :--- | :--- | :--- |
 | [**AtomicGraph**](https://github.com/erhusoft/AtomicGraph) | Engine | C++11 reactive attribute/dependency graph engine with C and Swift ABIs | Public · Apache-2.0 |
-| **AtomicCore** | Core | Fundamental runtime, state, and layout primitives | Private · In progress |
-| **AtomicUI** | UI | Declarative SwiftUI-compatible view layer and APIs | Private · In progress |
-| **AtomicRender** | Rendering | Scene graph, display list, and render pipeline integration | Private · In progress |
-| **AtomicGraphics** | Graphics | 2D graphics and drawing backend abstraction (macOS & Windows) | Private · In progress |
-| **AtomicText** | Text | Text layout, shaping, and typography | Private · In progress |
-| **AtomicKit** | Kit | Platform controls, windowing, and app integration | Private · In progress |
-| **AtomicChart** | Charts | Declarative data visualization and charting components | Private · In progress |
-| **AtomicData** | Data | State persistence and data modeling utilities | Private · In progress |
+| [**AtomicCore**](https://github.com/erhusoft/AtomicCore) | Core | Fundamental runtime, state, and layout primitives | Public · In progress |
+| [**AtomicUI**](https://github.com/erhusoft/AtomicUI) | UI | Declarative SwiftUI-compatible view layer and APIs | Public · In progress |
+| [**AtomicRender**](https://github.com/erhusoft/AtomicRender) | Rendering | Scene graph, display list, and render pipeline integration | Public · In progress |
+| [**AtomicGraphics**](https://github.com/erhusoft/AtomicGraphics) | Graphics | 2D graphics and drawing backend abstraction (macOS & Windows) | Public · In progress |
+| [**AtomicText**](https://github.com/erhusoft/AtomicText) | Text | Text layout, shaping, and typography | Public · In progress |
+| [**AtomicKit**](https://github.com/erhusoft/AtomicKit) | Kit | Platform controls, windowing, and app integration | Public · In progress |
+| [**AtomicChart**](https://github.com/erhusoft/AtomicChart) | Charts | Declarative data visualization and charting components | Public · In progress |
+| [**AtomicData**](https://github.com/erhusoft/AtomicData) | Data | State persistence and data modeling utilities | Public · In progress |
 
 ---
 
