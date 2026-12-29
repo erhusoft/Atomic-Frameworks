@@ -47,6 +47,28 @@ AtomicGraph  AtomicRender   │          │
 
 ---
 
+## Clonar el workspace completo
+
+Todos los módulos y apps resuelven sus dependencias mediante rutas locales relativas dentro de una misma carpeta raíz (`Atomic-Workspace/`). Clona primero todos los repositorios juntos:
+
+**macOS (zsh / bash):**
+
+```sh
+mkdir -p Atomic-Workspace && cd Atomic-Workspace
+for repo in Atomic-Frameworks AtomicGraph AtomicGraphics AtomicText AtomicRender AtomicKit AtomicCore AtomicUI AtomicData AtomicChart; do
+  git clone "https://github.com/erhusoft/$repo.git"
+done
+```
+
+**Windows (PowerShell):**
+
+```powershell
+mkdir Atomic-Workspace; cd Atomic-Workspace
+foreach ($repo in "Atomic-Frameworks","AtomicGraph","AtomicGraphics","AtomicText","AtomicRender","AtomicKit","AtomicCore","AtomicUI","AtomicData","AtomicChart") {
+  git clone "https://github.com/erhusoft/$repo.git"
+}
+```
+
 ## Estructura de carpetas esperada
 
 Todos los módulos y aplicaciones resuelven sus dependencias por rutas relativas vecinas dentro de una misma carpeta raíz:
