@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="Atomic Frameworks" src="assets/atomic-frameworks-banner.jpg" width="100%">
+</p>
+
 # Atomic Frameworks
 
 Índice central del **Atomic SDK**: pila de frameworks declarativos compatibles con **SwiftUI** para **macOS** y **Windows**, construida sobre el motor reactivo en C++20 `AtomicGraph`.
