@@ -99,10 +99,10 @@ cd Atomic-Frameworks/examples/Gallery
 ATOMIC_UI=1 swift build -c release
 .build/release/Gallery
 
-# GraphViewStudioUI
+# GraphViewStudioUI (acepta un mapa .json de ejemplo como argumento)
 cd Atomic-Frameworks/examples/GraphViewStudioUI
 ATOMIC_UI=1 swift build -c release
-.build/release/GraphViewStudioUI
+.build/release/GraphViewStudioUI Samples/taskflow.json
 ```
 
 **Con SwiftUI nativo del sistema (solo macOS, para comparación):**
