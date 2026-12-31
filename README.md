@@ -49,8 +49,11 @@ AtomicGraph  AtomicRender   │          │
 
 Las dos apps corriendo con `AtomicUI` en Windows 11:
 
-- [Gallery](assets/videos/gallery.mov) (52 s)
-- [GraphViewStudioUI](assets/videos/graphviewstudio.mov) (62 s)
+| Gallery (52 s) | GraphViewStudioUI (62 s) |
+| --- | --- |
+| [![Gallery](assets/videos/gallery.jpg)](assets/videos/gallery.mp4) | [![GraphViewStudioUI](assets/videos/graphviewstudio.jpg)](assets/videos/graphviewstudio.mp4) |
+
+Clic en la imagen para ver el video (MP4, H.264).
 
 ---
 
