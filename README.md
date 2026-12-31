@@ -45,6 +45,13 @@ AtomicGraph  AtomicRender   │          │
 - **`Gallery`**: catálogo interactivo de controles, layouts, gráficas (`AtomicChart`) y persistencia (`AtomicData`).
 - **`GraphViewStudioUI`**: visualizador interactivo de grafos y flujos de código en `AtomicUI` (con soporte de comparación directa frente a SwiftUI nativo en macOS).
 
+### Videos
+
+Las dos apps corriendo con `AtomicUI` en Windows 11:
+
+- [Gallery](assets/videos/gallery.mov) (52 s)
+- [GraphViewStudioUI](assets/videos/graphviewstudio.mov) (62 s)
+
 ---
 
 ## Clonar el workspace completo
