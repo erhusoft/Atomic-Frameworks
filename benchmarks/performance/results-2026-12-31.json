@@ -1,0 +1,158 @@
+{
+  "AtomicUI": {
+    "controls": {
+      "buildMs": 143.79224996082485,
+      "frameMedianMs": 152.4810001719743,
+      "memoryMB": 84.97076416015625,
+      "updateCPUPercent": 99.93930547895906,
+      "updateMedianMs": 30.033749993890524,
+      "updateP95Ms": 30.62591701745987,
+      "what": "200 controls (toggles, sliders, buttons, fields), some change"
+    },
+    "grid": {
+      "buildMs": 121.98549997992814,
+      "frameMedianMs": 126.12016685307026,
+      "memoryMB": 52.580078125,
+      "updateCPUPercent": 99.93909030816219,
+      "updateMedianMs": 52.34512500464916,
+      "updateP95Ms": 54.16720802895725,
+      "what": "1000 cells (25 x 40), every cell changes"
+    },
+    "list": {
+      "buildMs": 574.6344579383731,
+      "frameMedianMs": 527.2912092041224,
+      "memoryMB": 163.84588623046875,
+      "updateCPUPercent": 99.94658525317303,
+      "updateMedianMs": 47.44758293963969,
+      "updateP95Ms": 47.79945779591799,
+      "what": "2000 rows, one row changes"
+    },
+    "nested": {
+      "buildMs": 163.59337489120662,
+      "frameMedianMs": 202.5856669060886,
+      "memoryMB": 81.017822265625,
+      "updateCPUPercent": 99.94578709597384,
+      "updateMedianMs": 64.93412493728101,
+      "updateP95Ms": 66.3247499614954,
+      "what": "a tree 6 deep, 3 wide (729 leaves), the leaves change"
+    },
+    "shapes": {
+      "buildMs": 50.52120890468359,
+      "frameMedianMs": 47.34612489119172,
+      "memoryMB": 32.73614501953125,
+      "updateCPUPercent": 99.92095884078206,
+      "updateMedianMs": 19.96391685679555,
+      "updateP95Ms": 20.311166997998953,
+      "what": "600 circles, all move"
+    },
+    "text": {
+      "buildMs": 38.02491584792733,
+      "frameMedianMs": 19.669000059366226,
+      "memoryMB": 27.1112060546875,
+      "updateCPUPercent": 99.90955347190246,
+      "updateMedianMs": 4.92262514308095,
+      "updateP95Ms": 5.101958056911826,
+      "what": "300 lines of styled text, one line changes"
+    }
+  },
+  "AtomicUI-Windows": {
+    "controls": {
+      "buildMs": 275.96729999640957,
+      "frameMedianMs": 272.07379999163095,
+      "memoryMB": 85.140625,
+      "updateMedianMs": 70.4569000081392,
+      "updateP95Ms": 72.2717000026023
+    },
+    "grid": {
+      "buildMs": 225.11970000050496,
+      "frameMedianMs": 231.16749999462627,
+      "memoryMB": 85.28125,
+      "updateMedianMs": 114.29059998772573,
+      "updateP95Ms": 119.29269999382086
+    },
+    "list": {
+      "buildMs": 890.9763999981806,
+      "frameMedianMs": 815.1952000043821,
+      "memoryMB": 231.7890625,
+      "updateMedianMs": 108.08340000221506,
+      "updateP95Ms": 109.56029999942984
+    },
+    "nested": {
+      "buildMs": 361.97209999954794,
+      "frameMedianMs": 374.52959999791346,
+      "memoryMB": 111.9921875,
+      "updateMedianMs": 165.5351000081282,
+      "updateP95Ms": 169.51089999929536
+    },
+    "shapes": {
+      "buildMs": 76.69020000321325,
+      "frameMedianMs": 80.68949999869801,
+      "memoryMB": 40.875,
+      "updateMedianMs": 24.171600001864135,
+      "updateP95Ms": 24.85079999314621
+    },
+    "text": {
+      "buildMs": 56.760299994493835,
+      "frameMedianMs": 44.473899994045496,
+      "memoryMB": 26.390625,
+      "updateMedianMs": 13.403600009041838,
+      "updateP95Ms": 13.898300006985664
+    }
+  },
+  "SwiftUI": {
+    "controls": {
+      "buildMs": 283.5316250566393,
+      "frameMedianMs": 189.29224996827543,
+      "memoryMB": 82.93914794921875,
+      "updateCPUPercent": 99.93472527719838,
+      "updateMedianMs": 29.35962495394051,
+      "updateP95Ms": 30.18179116770625,
+      "what": "200 controls (toggles, sliders, buttons, fields), some change"
+    },
+    "grid": {
+      "buildMs": 176.31429200991988,
+      "frameMedianMs": 106.69987509027123,
+      "memoryMB": 93.673583984375,
+      "updateCPUPercent": 99.9233501080197,
+      "updateMedianMs": 81.21991599909961,
+      "updateP95Ms": 82.38662499934435,
+      "what": "1000 cells (25 x 40), every cell changes"
+    },
+    "list": {
+      "buildMs": 413.58587495051324,
+      "frameMedianMs": 382.7897079754621,
+      "memoryMB": 163.81500244140625,
+      "updateCPUPercent": 99.96820509860875,
+      "updateMedianMs": 28.446291806176305,
+      "updateP95Ms": 28.99966691620648,
+      "what": "2000 rows, one row changes"
+    },
+    "nested": {
+      "buildMs": 214.26987508311868,
+      "frameMedianMs": 164.44070800207555,
+      "memoryMB": 87.59552001953125,
+      "updateCPUPercent": 99.66611968360706,
+      "updateMedianMs": 130.7742919307202,
+      "updateP95Ms": 131.97895791381598,
+      "what": "a tree 6 deep, 3 wide (729 leaves), the leaves change"
+    },
+    "shapes": {
+      "buildMs": 42.195291025564075,
+      "frameMedianMs": 15.104916878044605,
+      "memoryMB": 34.4078369140625,
+      "updateCPUPercent": 99.91287347494905,
+      "updateMedianMs": 6.230332888662815,
+      "updateP95Ms": 6.308957934379578,
+      "what": "600 circles, all move"
+    },
+    "text": {
+      "buildMs": 50.70641613565385,
+      "frameMedianMs": 32.71916601806879,
+      "memoryMB": 50.2674560546875,
+      "updateCPUPercent": 99.90483069819487,
+      "updateMedianMs": 2.2985420655459166,
+      "updateP95Ms": 2.378708915784955,
+      "what": "300 lines of styled text, one line changes"
+    }
+  }
+}

@@ -66,6 +66,13 @@ Resultados de paridad frente a los frameworks de Apple en macOS 15.8.3:
 | `AtomicGraph` vs `AttributeGraph` | 884 / 944 escenarios iguales (93,6 %) | [benchmarks/graph](benchmarks/graph/README.md) |
 | `AtomicCore` / `AtomicUI` vs SwiftUI nativo | 4580 / 4590 casos iguales (99,8 %) | [benchmarks/ui](benchmarks/ui/README.md) |
 
+Rendimiento en Apple M1 (media geométrica de 6 escenas; Windows en una máquina virtual ARM64):
+
+| Comparación | Crear | Actualizar | Frame | Memoria | Detalle |
+| --- | --- | --- | --- | --- | --- |
+| AtomicUI Mac frente a SwiftUI | 1,20x más rápido | 0,80x | 0,83x | 24 % menos | [benchmarks/performance](benchmarks/performance/README.md) |
+| AtomicUI Windows frente a AtomicUI Mac | 1,74x más lento | 2,15x más lento | 1,82x más lento | 25 % más | [benchmarks/performance](benchmarks/performance/README.md) |
+
 ---
 
 ## Clonar el workspace completo
