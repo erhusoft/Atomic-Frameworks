@@ -57,6 +57,17 @@ Clic en la imagen para ver el video (MP4, H.264).
 
 ---
 
+## Benchmarks
+
+Resultados de paridad frente a los frameworks de Apple en macOS 15.8.3:
+
+| Comparación | Resultado | Detalle |
+| --- | --- | --- |
+| `AtomicGraph` vs `AttributeGraph` | 884 / 944 escenarios iguales (93,6 %) | [benchmarks/graph](benchmarks/graph/README.md) |
+| `AtomicCore` / `AtomicUI` vs SwiftUI nativo | 4580 / 4590 casos iguales (99,8 %) | [benchmarks/ui](benchmarks/ui/README.md) |
+
+---
+
 ## Clonar el workspace completo
 
 Todos los módulos y apps resuelven sus dependencias mediante rutas locales relativas dentro de una misma carpeta raíz (`Atomic-Workspace/`). Clona primero todos los repositorios juntos:
