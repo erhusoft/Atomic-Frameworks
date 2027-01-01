@@ -10,7 +10,7 @@ How closely [AtomicGraph](https://github.com/erhusoft/AtomicGraph) matches Apple
 
 ## Before vs after (944 scenarios)
 
-| Metric | Before (`f0ff0d0`) | After (`8e5bf45`, release `v0.3.0`) | Change |
+| Metric | Before | After (`8e5bf45`, release `v0.3.0`) | Change |
 | :--- | :---: | :---: | :---: |
 | **Equal scenarios (exact output)** | **882 / 944** (93.4 %) | **884 / 944** (93.6 %) | **+2** |
 | **Known differences** | **62** | **60** | **−2** |
