@@ -19,6 +19,8 @@ How closely [AtomicGraph](https://github.com/erhusoft/AtomicGraph) matches Apple
 | **C++ tests** | 75 / 75 | **75 / 75** | 0 failures |
 | **Swift tests** | 85 / 85 | **85 / 85** | 0 failures |
 
+**Re-run 2027-01-01** (public `b8e4e6f`, reads that are not brought up to date beforehand): the same **884 / 944**, 60 known, 0 trace-only, 0 unexpected; C++ tests 75 / 75, Swift tests **87 / 87**.
+
 ### What closed the gap
 
 | Change | Public commit | What it closed |

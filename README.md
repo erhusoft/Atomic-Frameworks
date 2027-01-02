@@ -64,7 +64,7 @@ Resultados de paridad frente a los frameworks de Apple en macOS 15.8.3:
 | Comparación | Resultado | Detalle |
 | --- | --- | --- |
 | `AtomicGraph` vs `AttributeGraph` | 884 / 944 escenarios iguales (93,6 %) | [benchmarks/graph](benchmarks/graph/README.md) |
-| `AtomicCore` / `AtomicUI` vs SwiftUI nativo | 4580 / 4590 casos iguales (99,8 %) | [benchmarks/ui](benchmarks/ui/README.md) |
+| `AtomicCore` / `AtomicUI` vs SwiftUI nativo | 4585 / 4590 casos iguales (99,9 %) | [benchmarks/ui](benchmarks/ui/README.md) |
 
 Rendimiento en Apple M1 (media geométrica de 6 escenas; Windows en una máquina virtual ARM64):
 
